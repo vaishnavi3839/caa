@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Calibre Aviation Academy Feedback Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body {
+            background: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px 0;
+            color: #222;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #fff;
+            padding: 36px 30px 24px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(29, 51, 89, 0.10);
+        }
+        h2 {
+            color: #234a85;
+            margin-bottom: 28px;
+            letter-spacing: 0.02em;
+            font-size: 2.2rem;
+        }
+        label {
+            font-size: 1.05rem;
+            display: block;
+            margin-bottom: 8px;
+            margin-top: 18px;
+            font-weight: normal;
+        }
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 11px 14px;
+            margin-bottom: 8px;
+            border: 1px solid #e4e7ec;
+            border-radius: 6px;
+            background: #f6f7fa;
+            font-size: 1rem;
+            box-sizing: border-box;
+            resize: vertical;
+            transition: border-color 0.15s;
+        }
+        textarea {
+            min-height: 80px;
+        }
+        button {
+            background: #1e4e94;
+            color: #fff;
+            font-size: 1.14rem;
+            font-weight: 600;
+            padding: 13px 0;
+            border: none;
+            border-radius: 6px;
+            width: 100%;
+            margin-top: 22px;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        button:hover {
+            background: #19416d;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 14px;
+            }
+        }
+        .address-block {
+            background: #f7faff;
+            padding: 13px 14px 9px 14px;
+            margin-top: 20px;
+            border-radius: 8px;
+            font-size: 0.96rem;
+            color: #234a85;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Feedback Form</h2>
+        <form action="/submit-feedback" method="post">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+            <label for="course-feedback">Course Interested In</label>
+            <select id="course-feedback" name="course-feedback" required>
+                <option value="">Select a course</option>
+                <option value="Ground Handling">Ground Handling</option>
+                <option value="Air Ticketing">Air Ticketing</option>
+                <option value="Cabin Crew">Cabin Crew</option>
+                <option value="Cargo">Cargo</option>
+            </select>
+
+            <label for="rating">Overall Satisfaction</label>
+            <select id="rating" name="rating" required>
+                <option value="">Select rating</option>
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Good</option>
+                <option value="2">Fair</option>
+                <option value="1">Poor</option>
+            </select>
+
+            <label for="comments">Additional Comments</label>
+            <textarea id="comments" name="comments" placeholder="Type your comments here..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+        <div class="address-block">
+            Calibre Aviation Academy Pvt. Ltd.<br />
+            #105/2, Road No: 1, Veda Library Building, 2nd Floor, Close to Metro Pillar No: 1033, Beside Sindhu Logistics, S.R. Nagar, Hyderabad – 500038<br />
+            H.No 40-17/4/1, Sri Sai Nilayam, Opp to Canara Towers, Chandramouli Puram, Benz Circle, Vijayawada 520010.
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,714 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head> <meta charset="UTF-8"> <title>Aviation Academy</title> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- required --> <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> <style> /* Make all images scale */ img { max-width: 100%; height: auto; } /* Prevent content from overflowing */ body, html { overflow-x: hidden; } /* Responsive adjustments only for small screens */ @media (max-width: 768px) { body { font-size: 14px; } .navbar-links a { font-size: 14px; padding: 6px; } .cta-bar { flex-direction: column; align-items: stretch; } .cta-bar input, .cta-bar button { width: 100%; margin: 5px 0; } } @media (max-width: 480px) { body { font-size: 13px; } .section-title { font-size: 18px; text-align: center; } .section-subtitle { font-size: 14px; } .card, .google-review-card, .video-card, .student-card { width: 100% !important; /* stack naturally */ } .footer-columns { display: block; text-align: center; } } </style> </head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  /* make images & videos scale */
+  img, video, iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  html, body {
+    overflow-x: hidden; /* stop sideways scroll */
+  }
+
+  /* Tablet fix */
+  @media (max-width: 992px) {
+    .training-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .training-cards .card {
+      flex: 1 1 calc(50% - 16px);
+      min-width: 220px;
+    }
+    .contact-form-location-wrap {
+      flex-wrap: wrap;
+    }
+    .contact-form-box, .contact-info-box {
+      flex: 1 1 100%;
+    }
+  }
+
+  /* Phone fix */
+  @media (max-width: 600px) {
+    .navbar-links {
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .navbar-links a {
+      white-space: nowrap;
+      font-size: 14px;
+    }
+    .training-cards .card {
+      flex: 1 1 100%;
+    }
+    .footer-columns {
+      flex-direction: column;
+      text-align: center;
+    }
+    .cta-bar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .cta-bar input, .cta-bar button {
+      width: 100%;
+      margin: 5px 0;
+    }
+  }
+</style>
+
+<body>
+  <main>
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+
+<div class="desktop-6">
+  <div class="desktop-7">
+  <img class="image-1" src="logo.png" alt="Calibre Aviation Academy Logo" />
+  <nav class="navbar-links">
+  <a class="home" href="#our-training-programs">Home</a>
+  <a class="courses" href="#our-training-programs">Courses</a>
+  <a class="placements" href="#recent-placements">Placements</a>
+  <a class="testimonials" href="#video-testimonials">Testimonials</a>
+  <a class="about-us" href="aboutus.html">About Us</a>
+  </nav>
+  <div class="auth-buttons">
+  <button class="rectangle-enquiry" onclick="window.location.href='enquiry.html'">ENQUIRY</button>
+</div>
+
+
+</div>
+  <div class="desktop-72">
+    <img class="image-2" src="" />
+    <div class="shape-your-future-in-aviation-excellence">
+      Shape Your Future In Aviation Excellence
+    </div>
+    <div class="cta-buttons">
+  <button class="explore-courses"
+        onclick="window.location.href='#our-training-programs'">
+  Explore Courses
+  </button>
+  <button class="book-a-visit">Book A Visit</button>
+</div>
+
+    <div
+      class="calibre-aviation-academy-offers-world-class-training-with-industry-leading-placement-rates-and-state-of-the-art-facilities"
+    >
+      Calibre Aviation Academy offers world-class training with industry-leading
+      placement rates and state-of-the-art facilities.
+    </div>
+  </div>
+  <section id="our-training-programs" class="training-section">
+  <h2 id="our-training-programs-title" class="section-title">Our Training Programs</h2>
+  <p class="section-subtitle">
+    Comprehensive aviation training programs designed to meet international standards and prepare you<br>
+    for a successful career in the aviation industry.
+  </p>
+  </section>
+
+
+  <div class="training-cards">
+  <!-- Ground Handling -->
+  <div class="card">
+    <img src="groundhand.jpg" alt="Ground Handling">
+    <h3>Ground Handling</h3>
+    <p>Comprehensive training in airport ground operations and aircraft handling services.</p>
+    <ul>
+      <li>Baggage Handling</li>
+      <li>Aircraft Servicing</li>
+      <li>Safety Procedures</li>
+    </ul>
+    <a href="groundhadeling.html" class="btn">Learn More</a>
+  </div>
+  <!-- Cabin Crew -->
+  <div class="card">
+    <img src="cabincr.jpg" alt="Cabin Crew">
+    <h3>Cabin Crew</h3>
+    <p>Professional training for aspiring flight attendants with focus on service and safety.</p>
+    <ul>
+      <li>Safety Procedures</li>
+      <li>Customer Service</li>
+      <li>Emergency Response</li>
+    </ul>
+    <a href="cabincrew.html" class="btn">Learn More</a>
+  </div>
+  <!-- Air Ticketing -->
+  <div class="card">
+    <img src="airtick.jpg" alt="Air Ticketing">
+    <h3>Air Ticketing</h3>
+    <p>Learn professional air ticketing and reservation systems operations.</p>
+    <ul>
+      <li>Reservation Systems</li>
+      <li>Fare Calculations</li>
+      <li>Travel Documentation</li>
+    </ul>
+    <a href="airticketing.html" class="btn">Learn More</a>
+  </div>
+  <!-- Passenger Service Agent -->
+  <div class="card">
+    <img src="passergerser.webp" alt="Passenger Service Agent">
+    <h3>Passenger Service Agent</h3>
+    <p>Training for airport passenger service and airline ground operations.</p>
+    <ul>
+      <li>Check-in Procedures</li>
+      <li>Passenger Assistance</li>
+      <li>Flight Documentation</li>
+    </ul>
+    <a href="psa.html" class="btn">Learn More</a>
+  </div>
+</div>
+
+
+<section id="recent-placements" class="recent-placements-carousel">
+  <h2>Recent Placements</h2>
+  <div class="carousel-wrapper">
+    <div class="carousel" id="studentCarousel">
+      <!-- 15 Student Cards -->
+      <div class="student-card">
+        <img src="student1.png" alt="Student 1">
+        <h4>Tanvi Muvva</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="student 2.png" alt="Student 2">
+        <h4>Ramesh sacral</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s10.png" alt="Student 3">
+        <h4>Yuvraj</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s6.png" alt="Student 4">
+        <h4>Neeraj</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s5.png" alt="Student 5">
+        <h4>Srivennela</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s4.png" alt="Student 6">
+        <h4>Jyothika</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s7.png" alt="Student 7">
+        <h4>Nithin</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s8.png" alt="Student 8">
+        <h4>Fathima</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s9.png" alt="Student 9">
+        <h4>Siddipet</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+      <div class="student-card">
+        <img src="s3.png" alt="Student 10">
+        <h4>Ram tej</h4>
+        <p>Rajiv Gandhi International Placements</p>
+      </div>
+    
+      
+    </div>
+  </div>
+</section>
+
+    <div class="graduate-reviews-section">
+  <h2>What Our Graduates Say</h2>
+  <p>Real Google reviews from our proud alumni sharing their journey at Calibre Aviation Academy.</p>
+
+  <div class="google-style-carousel">
+    <!-- Review 1 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="akul.png" alt="Megha Patel">
+        <div>
+          <strong>Akula Tejaswini</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"It was a good experience to know about such an academy.trusted and 100% job placement...classes are being run well..if any one wants means join in calibre Aviation academy..✈️."</p>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="a.png" alt="Ankit Deshmukh">
+        <div>
+          <strong>Archana Boinipelli</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"It's my immense pleasure to be a student in this calibre aviation academy.which provides a huge knowledge about aviation industry and the departments it exists and not only about the knowledge of aviation industry also about the communication and soft skills which can give a good path to reach your goals in this industry."</p>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="s.png" alt="Simran Kaur">
+        <div>
+          <strong>suja cs</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"We had privilege to visit the calibre aviation academy today for interaction with organisers. An excellent academy for getting well trained for careers in aviation industry. Classes are being run well , placements are excellent."</p>
+    </div>
+
+    <!-- Review 4 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="bhav.png" alt="Rajiv Menon">
+        <div>
+          <strong>Bhavani Mullapati</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"One of the best calibra aviation academy 100% Job in hyderabad."</p>
+    </div>
+
+    <!-- Review 5 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="jyot.png" alt="Sana Ali">
+        <div>
+          <strong>Jyothika Reddy</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"I had an excellent experience with calibre institute of aviation a coaching centre that offers quality course in aviation. They have multiple facilities and approachable faculty who are highly specialized in their fields. I was impressed by the fact that they were no extra fees involved, making it convenient for students."</p>
+    </div>
+
+    <!-- Review 6 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="boy.png" alt="Karan Tiwari">
+        <div>
+          <strong>Boyina Suresh</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"Calibre Aviation Academy offers quality training at affordable fees, ensuring every student gets expert guidance and in-depth knowledge for a successful aviation career."</p>
+    </div>
+
+    <!-- Review 7 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="shan.png" alt="Pooja Verma">
+        <div>
+          <strong>Shankar bhavani kommanti</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"Well experienced faculty , 100% genuine placements my many friends got placements now they are well settled , I suggest all of u who are interested once try this within 6 months u'll be having a permanent job it's my promise....!!!"</p>
+    </div>
+
+    <!-- Review 8 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="bhar.png" alt="Vikram Shetty">
+        <div>
+          <strong>Bhargav Yadari</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"One of the best academy in Hyderabad.Expirenced faculty and 100/percent job placement.....👍👍👍🙂🙂✈️"</p>
+    </div>
+
+    <!-- Review 9 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="diva.png" alt="Anjali Singh">
+        <div>
+          <strong>Divakar reyyi</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"I am very joyful to join in calibre aviation academy and I am very proud of being a part of member in calibre. faculties given knowledge about airport operations and grooming tips and its a nice fantastic academy I am very thankful to calibre aviation academy...."</p>
+    </div>
+
+    <!-- Review 10 -->
+    <div class="google-review-card">
+      <div class="review-header">
+        <img src="jam.png" alt="Nikhil Reddy">
+        <div>
+          <strong>Jameer basha</strong>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <p>"It is a wonderful experience to join in calibre, Aviation academic I am very proud of to be a part of calibre Aviation Academic student and With calibre Aviation help now, I am in GMR group of industries I’m very thankful to Caliber Aviation ☺️😊"</p>
+    </div>
+  </div>
+</div>
+
+<section id="video-testimonials" class="video-testimonials-section">
+  <h2 class="section-title">Video Testimonials</h2>
+    <div class="video-carousel">
+      <!-- Local Video 1 -->
+      <div class="video-card" onclick="openModal('video1.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss1.png" alt="Shaik Azeem">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Shaik Azeem</p>
+      </div>
+
+      <!-- YouTube Video 2 -->
+      <div class="video-card" onclick="openModal('video13.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss2.png" alt="Nandita">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Nandita</p>
+      </div>
+
+      <!-- YouTube Video 3 -->
+      <div class="video-card" onclick="openModal('video11 (online-video-cutter.com).mp4')">
+        <div class="thumbnail-container">
+          <img src="ss3.png" alt=" Fathima">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name"> Fathima</p>
+      </div>
+
+      <!-- YouTube Video 4 -->
+      <div class="video-card" onclick="openModal('video8.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss4.png" alt="Akhila">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Akhila</p>
+      </div>
+
+      <!-- YouTube Video 5 -->
+      <div class="video-card" onclick="openModal('video9.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss5.png" alt="Priyanka">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Priyanka</p>
+      </div>
+
+      <!-- YouTube Video 6 -->
+      <div class="video-card" onclick="openModal('video3.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss6.png" alt="Tanvi Muvva">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Tanvi Muvva</p>
+      </div>
+
+      <!-- YouTube Video 7 -->
+      <div class="video-card" onclick="openModal('video5.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss8.png" alt="Tanvi Muvva">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Jameer</p>
+      </div>
+      <div class="video-card" onclick="openModal('video2.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss7.png" alt="Neeraj">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Neeraj</p>
+      </div>
+      <div class="video-card" onclick="openModal('video4.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss9.png" alt="Ram tej">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Ram tej</p>
+      </div>
+      <div class="video-card" onclick="openModal('video6.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss10.png" alt="Jyothika">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Jyothika</p>
+      </div>
+      <div class="video-card" onclick="openModal('video12.mp4')">
+        <div class="thumbnail-container">
+          <img src="ss11.png" alt="Archana">
+          <div class="play-button">&#9658;</div>
+        </div>
+        <p class="student-name">Archana</p>
+      </div>
+  </div>
+</section>
+
+  <!-- Fullscreen Modal -->
+  <div id="videoModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div class="modal-content">
+      <iframe id="modalVideo" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script>
+    function openModal(videoSrc) {
+      const modal = document.getElementById("videoModal");
+      const iframe = document.getElementById("modalVideo");
+
+      if (videoSrc.endsWith(".mp4")) {
+        iframe.outerHTML = `<video id="modalVideo" controls autoplay style="width:100%; height:100%; border-radius:12px;"><source src="${videoSrc}" type="video/mp4"></video>`;
+      } else {
+        iframe.outerHTML = `<iframe id="modalVideo" src="${videoSrc}?autoplay=1" frameborder="0" allowfullscreen></iframe>`;
+      }
+
+      modal.style.display = "block";
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("videoModal");
+      modal.style.display = "none";
+      const iframe = document.getElementById("modalVideo");
+      iframe.src = "";
+    }
+  </script>
+
+ 
+<div class="contact-main-section">
+  <div class="contact-form-location-wrap">
+
+    <!-- Contact Form -->
+    <div class="contact-form-box">
+      <div class="contact-title">Contact Us</div>
+      <form id="contactForm">
+        <label>Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email address" required>
+
+        <label>Phone No</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label>Subject</label>
+        <select id="subject" required>
+          <option value="">Select a subject</option>
+          <option>Admission Enquiry</option>
+          <option>Courses</option>
+          <option>Other</option>
+        </select>
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Enter your message" required></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+    </div>
+
+    <!-- Location Info -->
+    <div class="contact-info-box">
+      <div class="location-header">
+        <div class="contact-info-title">Location</div>
+        <button id="location-arrow" class="arrow-btn">&#9654;</button>
+      </div>
+
+      <div class="contact-map-placeholder" id="branch-map">Map Placeholder</div>
+
+      <div class="contact-address" id="branch-address"></div>
+
+      <button class="get-direction-btn" id="direction-btn">Get direction</button>
+
+      <div class="contact-details">
+        <div class="contact-info-label">Contact information</div>
+        <div class="icon-text email">
+          <img src="icons8-mail-50.png" alt="mail" class="icon">
+          <span id="branch-email"></span>
+        </div>
+        <div class="icon-text phone">
+          <img src="icons8-phone-50-2.png" alt="phone" class="icon">
+          <span id="branch-phone"></span>
+        </div>
+      </div>
+
+      <div class="connect-label">Connect with us</div>
+      <div class="social-icons">
+        <img src="icons8-twitter-50.png" alt="Twitter">
+        <img src="icons8-facebook-50.png" alt="Facebook">
+        <img src="icons8-instagram-50 (1).png" alt="Instagram">
+        <img src="icons8-linkedin-50-2.png" alt="LinkedIn">
+        <img src="icons8-youtube-50.png" alt="YouTube">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// Branch data
+const branches = [
+  {
+    address: `2nd floor, Veda Library building, 105/2 Rt, Road No #1,
+              Close to Metro Pillar No. 1033, beside Sindhu Logistics,
+              Sanjeeva Reddy Nagar, Hyderabad, Telangana 500038`,
+    email: "calibreaviation@gmail.com",
+    phone: "08341040921",
+    mapContent: "Map Placeholder for Veda Library branch",
+    directionUrl: "https://maps.google.com/?q=Veda+Library+building"
+  },
+  {
+    address: `Sri Sai Nilayam, 40-17/4/1, opp. to Canara Towers,
+              Chandra Mouli Puram, Sriram Nagar, Benz Circle,
+              Vijayawada, Andhra Pradesh 520010`,
+    email: "calibreaviation@gmail.com",
+    phone: "08341040921",
+    mapContent: "Map Placeholder for Vijayawada branch",
+    directionUrl: "https://www.google.com/maps/dir//Sri+Sai+Nilayam,+40-17%2F4%2F1,+opp.+to+Canara+Towers,+Chandra+Mouli+Puram,+Sriram+Nagar,+Benz+Circle,+Vijayawada,+Andhra+Pradesh+520010/@16.4974438,80.5693268,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3a35fb4cf2f619ab:0x2fbe50c861ca8ffe!2m2!1d80.6517286!2d16.4974599?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D"
+  }
+];
+
+
+let currentBranch = 0;
+
+// DOM elements
+const addressEl = document.getElementById('branch-address');
+const emailEl = document.getElementById('branch-email');
+const phoneEl = document.getElementById('branch-phone');
+const mapEl = document.getElementById('branch-map');
+const directionBtn = document.getElementById('direction-btn');
+const arrowBtn = document.getElementById('location-arrow');
+
+function updateBranchInfo(index) {
+  const branch = branches[index];
+
+  // Fade out
+  addressEl.style.opacity = 0;
+  mapEl.style.opacity = 0;
+  emailEl.style.opacity = 0;
+  phoneEl.style.opacity = 0;
+  directionBtn.style.opacity = 0;
+
+  setTimeout(() => {
+    addressEl.textContent = branch.address;
+    mapEl.textContent = branch.mapContent;
+    emailEl.textContent = branch.email;
+    phoneEl.textContent = branch.phone;
+    directionBtn.onclick = () => window.open(branch.directionUrl, '_blank');
+
+    // Fade in
+    addressEl.style.opacity = 1;
+    mapEl.style.opacity = 1;
+    emailEl.style.opacity = 1;
+    phoneEl.style.opacity = 1;
+    directionBtn.style.opacity = 1;
+  }, 300);
+
+  arrowBtn.classList.toggle('rotate', index !== 0);
+}
+
+// Toggle branches on arrow click
+arrowBtn.addEventListener('click', () => {
+  currentBranch = (currentBranch + 1) % branches.length;
+  updateBranchInfo(currentBranch);
+});
+updateBranchInfo(currentBranch);
+
+
+// WhatsApp form submission
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  // Get form values
+  const name = document.getElementById('fullName').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const subject = document.getElementById('subject').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  // Format message for WhatsApp
+  const whatsappMessage = 
+    `*Contact Enquiry*%0A%0A` +
+    `*Name:* ${name}%0A` +
+    `*Email:* ${email}%0A` +
+    `*Phone:* ${phone}%0A` +
+    `*Subject:* ${subject}%0A` +
+    `*Message:* ${message}`;
+
+  // Your WhatsApp number (country code + number, no + or spaces)
+  const phoneNumber = "918341040921"; // Replace with your number
+
+  // Open WhatsApp
+  const waURL = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
+  window.open(waURL, '_blank');
+});
+</script>
+
+
+<!-- Call to action bar -->
+<div class="cta-bar">
+  <div class="cta-text">Ready to start your aviation career?</div>
+  <input type="text" placeholder="First name" class="cta-input">
+  <input type="email" placeholder="Email address" class="cta-input">
+  <button class="cta-btn">Apply Now</button>
+</div>
+
+<!-- Footer section -->
+<footer class="custom-footer">
+  <div class="footer-columns">
+    <div class="footer-logo-block">
+      <img src="logo.png" alt="Logo" class="footer-logo"/>
+      <div class="footer-tagline">
+        Your One-Stop Solution to Achieve Your Dreams and Accelerate Your Career!
+      </div>
+    </div>
+    <div>
+      <div class="footer-link-title">QUICK LINKS</div>
+      <div class="footer-link">Home</div>
+      <div class="footer-link">Courses</div>
+      <div class="footer-link">Placements</div>
+      <div class="footer-link">Testimonials</div>
+    </div>
+    <div>
+      <div class="footer-link-title">COURSES</div>
+      <div class="footer-link">Ground Handelling</div>
+      <div class="footer-link">Cabin crew</div>
+      <div class="footer-link">Air cargo</div>
+      <div class="footer-link">Air ticketing</div>
+    </div>
+    <div>
+      <div class="footer-link-title">HELP</div>
+      <div class="footer-link">08341040921</div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    © Copyright 2023, All Rights Reserved by Calibre aviation academy
+  </div>
+</footer>
+<!-- Floating Sidebar -->
+<div class="floating-sidebar right">
+  <a href="tel:08341040921" class="sidebar-btn">
+    <i class="fas fa-phone"></i>
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=2nd+floor,+Veda+Library+building,+105/2+Road+No+1,+Close+to+Metro+Pillar+No+1033,+beside+Sindhu+Logistics,+Sanjeeva+Reddy+Nagar,+Hyderabad,+Telangana+500038" target="_blank" class="sidebar-btn">
+  <i class="fas fa-map-marker-alt"></i>
+</a>
+  <a href="enquiry.html" class="sidebar-btn text-btn">ENQUIRY</a>
+  <a href="feedback.html" class="sidebar-btn text-btn">FEEDBACK</a>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+

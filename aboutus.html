@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Calibre Aviation Academy</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7faff;
+      color: #1a2c55;
+      line-height: 1.7;
+
+      /* Background logo */
+      background-image: url('logo without back.png');
+      background-repeat: no-repeat;
+      background-position: center 200%;
+      background-size: 700px 700px; /* Adjust size as needed */
+      background-origin: content-box;
+      background-attachment: fixed;
+      opacity: 1;
+      position: relative;
+    }
+
+    /* Add a transparent overlay to tone down the logo so text stays clear */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(247, 250, 255, 0.92); /* a white-ish transparent overlay */
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Make sure content appears above overlay */
+    header,
+    main,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d1b4c, #163a7c);
+      color: white;
+      padding: 20px 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    header a {
+      text-decoration: none;
+      font-size: 1.5rem;
+      color: white;
+      transition: opacity 0.3s ease;
+    }
+
+    header a:hover {
+      opacity: 0.7;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      color: #344870;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: #0d3c8a;
+      font-size: 1.6rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      height: 3px;
+      width: 60px;
+      background: #0d3c8a;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .mission-vision {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .mission-vision div {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+      transition: transform 0.3s;
+    }
+
+    .mission-vision div:hover {
+      transform: translateY(-5px);
+    }
+
+    .mission-vision h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #0659b0;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .highlight-card {
+      background: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .highlight-card h4 {
+      margin: 0 0 10px 0;
+      color: #0d3c8a;
+    }
+
+    .highlight-card p {
+      font-size: 0.95rem;
+      margin: 0;
+      color: #455b89;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 20px;
+      background: #0d1b4c;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 720px) {
+      .mission-vision {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="javascript:history.back()">←</a>
+    <h1>About Us</h1>
+  </header>
+
+  <main>
+    <p>
+      <strong>Calibre Aviation Academy Private Limited</strong> is a premier aviation training institute headquartered in Hyderabad, with a strong presence across <strong>Telangana</strong> and <strong>Andhra Pradesh</strong>. We specialize in <strong>Airport Ground Handling, Cabin Crew, and Air Ticketing</strong>, backed by a strong focus on placements.
+    </p>
+    <p>
+      At Calibre, we go beyond training—we transform careers. Our holistic programs combine technical aviation skills with spoken English, soft skills, fire & safety, first aid, grooming, and interview preparation, ensuring our students are confident, professional, and job-ready.
+    </p>
+
+    <h2>Our Mission & Vision</h2>
+    <div class="mission-vision">
+      <div>
+        <h3>🎯 Mission</h3>
+        <p>
+          To equip aspiring aviation professionals with industry-standard knowledge, practical skills, and personal development training that make them stand out in a competitive global market.
+        </p>
+      </div>
+      <div>
+        <h3>🌍 Vision</h3>
+        <p>
+          To be the most trusted aviation academy in India, bridging the gap between talent and opportunity while shaping the future of the aviation workforce.
+        </p>
+      </div>
+    </div>
+
+    <h2>Why Choose Calibre?</h2>
+    <div class="highlights">
+      <div class="highlight-card">
+        <h4>✈️ Assured Placements</h4>
+        <p>Proven track record of placing students at leading airports, airlines, and travel companies.</p>
+      </div>
+      <div class="highlight-card">
+        <h4>🏆 Proven Excellence</h4>
+        <p>A legacy of delivering quality training with consistent success stories.</p>
+      </div>
+      <div class="highlight-card">
+        <h4>💼 Career Readiness</h4>
+        <p>Soft skills, grooming, safety, and interview prep ensure students are future-ready.</p>
+      </div>
+      <div class="highlight-card">
+        <h4>👩‍✈️ Expert Mentorship</h4>
+        <p>Personalized guidance from experienced trainers passionate about student success.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Calibre Aviation Academy Private Limited. All Rights Reserved.
+  </footer>
+</body>
+</html>

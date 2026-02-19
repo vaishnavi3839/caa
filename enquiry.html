@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calibre Aviation Academy Enquiry Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px 0;
+            color: #222;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #fff;
+            padding: 36px 30px 24px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(29, 51, 89, 0.10);
+        }
+        h2 {
+            color: #234a85;
+            margin-bottom: 28px;
+            letter-spacing: 0.02em;
+            font-size: 2.2rem;
+        }
+        label {
+            font-size: 1.05rem;
+            display: block;
+            margin-bottom: 8px;
+            margin-top: 18px;
+            font-weight: normal;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px 14px;
+            margin-bottom: 8px;
+            border: 1px solid #e4e7ec;
+            border-radius: 6px;
+            background: #f6f7fa;
+            font-size: 1rem;
+            box-sizing: border-box;
+            resize: vertical;
+            transition: border-color 0.15s;
+        }
+        input[type="checkbox"] {
+            transform: scale(1.15);
+            margin-right: 9px;
+            vertical-align: middle;
+        }
+        .checkbox-group {
+            margin: 8px 0 14px 2px;
+        }
+        .checkbox-label {
+            font-size: 1.01rem;
+            cursor: pointer;
+            margin-right: 22px;
+        }
+        .section {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #234a85;
+            font-size: 1.08rem;
+        }
+        .row {
+            display: flex;
+            gap: 16px;
+        }
+        .row > div {
+            flex: 1;
+        }
+        button {
+            background: #1e4e94;
+            color: #fff;
+            font-size: 1.14rem;
+            font-weight: 600;
+            padding: 13px 0;
+            border: none;
+            border-radius: 6px;
+            width: 100%;
+            margin-top: 22px;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        button:hover {
+            background: #19416d;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 14px; }
+            .row { flex-direction: column; gap: 0;}
+        }
+        .address-block {
+            background: #f7faff;
+            padding: 13px 14px 9px 14px;
+            margin-top: 20px;
+            border-radius: 8px;
+            font-size: 0.96rem;
+            color: #234a85;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Enquiry Form</h2>
+        <form action="http://localhost:8000/enquiry" method="post">
+            <label for="enq_date">Date</label>
+            <input type="date" id="enq_date" name="enq_date">
+
+            <div class="row">
+                <div>
+                    <label for="weight">Weight</label>
+                    <input type="text" id="weight" name="weight" placeholder="Enter weight">
+                </div>
+                <div>
+                    <label for="height">Height</label>
+                    <input type="text" id="height" name="height" placeholder="Enter height">
+                </div>
+            </div>
+            
+            <label for="full_name">Full Name of the Student</label>
+            <input type="text" id="full_name" name="full_name" placeholder="Enter your full name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+            <div class="row">
+                <div>
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+                <div>
+                    <label for="qualification">Qualification</label>
+                    <input type="text" id="qualification" name="qualification" placeholder="Enter your qualification">
+                </div>
+            </div>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="2" placeholder="Enter your address"></textarea>
+
+            <div class="row">
+                <div>
+                    <label for="parent_name">Parent's Name</label>
+                    <input type="text" id="parent_name" name="parent_name" placeholder="Enter parent's name">
+                </div>
+                <div>
+                    <label for="parent_phone">Parent's Phone Number</label>
+                    <input type="tel" id="parent_phone" name="parent_phone" placeholder="Enter parent's phone number">
+                </div>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label for="tele_caller">Tele-caller</label>
+                    <input type="text" id="tele_caller" name="tele_caller" placeholder="Enter tele-caller name">
+                </div>
+                <div>
+                    <label for="counseling">Counseling Done By</label>
+                    <input type="text" id="counseling" name="counseling" placeholder="Enter counselor's name">
+                </div>
+            </div>
+
+            <div class="section">Preferred Course of Study</div>
+            <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" name="course" value="Ground Handling">Ground Handling</label>
+                <label class="checkbox-label"><input type="checkbox" name="course" value="Air Ticketing">Air Ticketing</label>
+                <label class="checkbox-label"><input type="checkbox" name="course" value="Cabin Crew">Cabin Crew</label>
+                <label class="checkbox-label"><input type="checkbox" name="course" value="Cargo">Cargo</label>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label for="preferred_date">Preferred Start Date</label>
+                    <input type="date" id="preferred_date" name="preferred_date">
+                </div>
+                <div>
+                    <label for="branch">Branch</label>
+                    <select id="branch" name="branch">
+                        <option value="">Select Branch</option>
+                        <option value="Vijayawada">Vijayawada</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="section">Fees Commitment</div>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="fees_commitment" value="Committed to fee structure">
+                    I am committed to the fee structure of the chosen course.
+                </label>
+                <input type="text" name="fees_amount" placeholder="Rupees _________/-" style="width: 180px; margin-bottom:4px;">
+                <br>
+                <label class="checkbox-label">
+                    <input type="checkbox" name="fees_commitment" value="Need more information">
+                    I would like more information about the fees.
+                </label>
+                <br>
+                <label>
+                    Is any other commitment given by us:
+                    <input type="text" name="other_commitments" placeholder="(specify if any)">
+                </label>
+                <br>
+                <label class="checkbox-label">
+                    Do you have a valid passport?
+                    <input type="checkbox" name="passport" value="Yes">Yes
+                    <input type="checkbox" name="passport" value="No" style="margin-left:12px;">No
+                </label>
+            </div>
+
+            <div class="section">Prior Aviation Experience</div>
+            <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" name="prior_exp" value="Yes">Yes</label>
+                <label class="checkbox-label"><input type="checkbox" name="prior_exp" value="No">No</label>
+                <input type="text" name="academy" placeholder="If yes, specify academy">
+            </div>
+
+            <div class="section">How did you hear about us?</div>
+            <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" name="source" value="Website">Website</label>
+                <label class="checkbox-label"><input type="checkbox" name="source" value="Social Media">Social Media</label>
+                <label class="checkbox-label"><input type="checkbox" name="source" value="Referral">Referral</label>
+                <input type="text" name="source_other" placeholder="Other: (please specify)">
+            </div>
+
+            <label for="additional">Any Additional Questions or Comments</label>
+            <textarea id="additional" name="additional" rows="3" placeholder="Type here"></textarea>
+
+            <button type="submit">Send Enquiry</button>
+        </form>
+
+        <div class="address-block">
+            Calibre Aviation Academy Pvt. Ltd.<br>
+            #105/2, Road No: 1, Veda Library Building, 2nd Floor, Close to Metro Pillar No: 1033, Beside Sindhu Logistics, S.R. Nagar, Hyderabad – 500038<br>
+            H.No 40-17/4/1, Sri Sai Nilayam, Opp to Canara Towers, Chandramouli Puram, Benz Circle, Vijayawada 520010.
+        </div>
+    </div>
+</body>
+</html>

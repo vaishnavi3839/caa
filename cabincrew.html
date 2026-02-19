@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cabin Crew - Learn More</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #222;
+    }
+
+    header {
+      position: relative;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      overflow: hidden;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.3rem;
+      opacity: 0.95;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Full-width angled background rectangles */
+    .big-rectangles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .big-rect {
+      position: absolute;
+      width: 140%;
+      height: 60%;
+      left: -20%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.9;
+      transform: skewY(-5deg);
+    }
+
+    .big-rect:nth-child(1) {
+      top: 0;
+      background: #102b67; /* main dark blue */
+    }
+
+    .big-rect:nth-child(2) {
+      top: 40%;
+      background: #3f72c0; /* lighter contrasting blue */
+      transform: skewY(-5deg) rotate(-2deg);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: #102b67;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+
+    .card ul li {
+      font-size: 1.1rem;
+      margin: 10px 0;
+      padding-left: 25px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: "✔";
+      color: #102b67;
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .back-btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #102b67;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #0a1c44;
+    }
+
+    footer {
+      background: #102b67;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="big-rectangles">
+      <div class="big-rect"></div>
+      <div class="big-rect"></div>
+    </div>
+    <h1>Cabin Crew Training</h1>
+    <p>Professional training to prepare you for an exciting career in the skies</p>
+  </header>
+
+  <div class="container">
+    
+    <div class="card">
+      <h2>What You Will Learn</h2>
+      <ul>
+        <li>Safety and Emergency Procedures</li>
+        <li>In-flight Service and Customer Care</li>
+        <li>Communication & Grooming Skills</li>
+        <li>First Aid Training</li>
+        <li>Teamwork and Leadership in Aviation</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Career Opportunities</h2>
+      <p>Upon completion, you can pursue a career with leading domestic and international airlines as:</p>
+      <ul>
+        <li>Cabin Crew / Flight Attendant</li>
+        <li>Senior Cabin Supervisor</li>
+        <li>Onboard Service Trainer</li>
+        <li>Cabin Safety Instructor</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>International-standard training modules</li>
+        <li>Highly experienced trainers</li>
+        <li>Focus on both practical & personality development</li>
+        <li>Guaranteed placement assistance</li>
+      </ul>
+    </div>
+
+    <a href="index.html" class="back-btn">⬅ Back to Courses</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Calibre Aviation Academy | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

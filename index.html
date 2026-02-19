@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        img, video {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            height: 50px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #0066cc;
+        }
+        
+        .enquiry-btn {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .enquiry-btn:hover {
+            background-color: #0052a3;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #333;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("back2.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .btn-primary:hover {
+            background-color: #0052a3;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Section Styling */
+        .section {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #003366;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Training Programs */
+        .training-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card h3 {
+            color: #003366;
+            margin-bottom: 10px;
+        }
+        
+        .card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .card ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+        
+        .card ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 8px;
+        }
+        
+        .card ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #0066cc;
+            font-weight: bold;
+        }
+        
+        .card .btn {
+            display: block;
+            text-align: center;
+            background-color: #0066cc;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .card .btn:hover {
+            background-color: #0052a3;
+        }
+        
+        /* Horizontal Scrolling Sections */
+        .horizontal-scroll-section {
+            padding: 60px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .scroll-container {
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 20px 0;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+        }
+        
+        .scroll-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        
+        .scroll-container::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        .scroll-container::-webkit-scrollbar-thumb {
+            background: #0066cc;
+            border-radius: 10px;
+        }
+        
+        .scroll-content {
+            display: inline-flex;
+            gap: 20px;
+        }
+        
+        .student-card {
+            display: inline-block;
+            width: 150px;
+            
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            white-space: normal;
+        }
+        
+        .student-card img {
+            padding-left: 30px;
+            width: 80%;
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        .student-card h4 {
+            padding: 15px 15px 5px;
+            color: #003366;
+        }
+        
+        .student-card p {
+            padding: 0 15px 15px;
+            color: #666;
+        }
+        .review-card {
+            display: inline-block;
+            width: 600px; /* Wider width */
+            height: 160px; /* Smaller height */
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            white-space: normal;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .review-header img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        
+        .review-header div {
+            flex: 1;
+        }
+        
+        .review-header strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+        
+        .stars {
+            color: #ffc107;
+            font-size: 14px;
+        }
+        
+        .review-card p {
+            color: #666;
+            font-style: italic;
+            font-size: 14px;
+            line-height: 1.4;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 3; /* Limit to 3 lines */
+            -webkit-box-orient: vertical;
+        }
+        
+        /* Video Testimonials */
+        .video-card {
+            display: inline-block;
+            width: 280px;
+            height: 350px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+            white-space: normal;
+        }
+        
+        .thumbnail-container {
+            position: relative;
+        }
+        
+        .thumbnail-container img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-60%, -60%);
+            background: rgba(0,0,0,0.7);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        
+        .student-name {
+            padding: 10px;
+            text-align: center;
+            font-weight: 600;
+            color: #003366;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background-color: #f0f4f8;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form h3 {
+            margin-bottom: 20px;
+            color: #003366;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .contact-info {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 20px;
+            color: #003366;
+        }
+        
+        .location-toggle {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .toggle-btn {
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #0066cc;
+        }
+        
+        .map-placeholder {
+            height: 200px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: #666;
+        }
+        
+        .contact-details {
+            margin-bottom: 25px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .contact-item i {
+            margin-right: 10px;
+            color: #0066cc;
+            width: 20px;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-icons a {
+            color: #0066cc;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: #0052a3;
+        }
+        
+        /* CTA Bar */
+        .cta-bar {
+            background-color: #003366;
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+        
+        .cta-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .cta-text {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .cta-form {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .cta-input {
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px;
+            min-width: 200px;
+        }
+        
+        .cta-btn {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-btn:hover {
+            background-color: #0052a3;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 60px 5% 30px;
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            height: 50px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-about {
+            color: #ccc;
+            line-height: 1.8;
+        }
+        
+        .footer-links h4 {
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-links a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #999;
+        }
+        
+        /* Floating Sidebar */
+        .floating-sidebar {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+        }
+        
+        .sidebar-btn {
+            background-color: #0066cc;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+        
+        .sidebar-btn.text-btn {
+            width: auto;
+            padding: 0 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .sidebar-btn:hover {
+            background-color: #0052a3;
+            transform: scale(1.1);
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+        }
+        
+        .modal-content {
+            position: relative;
+            margin: 5% auto;
+            width: 90%;
+            max-width: 800px;
+            height: 80%;
+        }
+        
+        .modal-content iframe, .modal-content video {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+        
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2001;
+        }
+        
+        /* Mobile Responsive Styles */
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-content {
+                justify-content: center;
+                text-align: center;
+            }
+            
+            .cta-form {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-wrap: wrap;
+            }
+            
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                gap: 0;
+                margin-top: 20px;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links a {
+                padding: 12px 0;
+                border-bottom: 1px solid #eee;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section {
+                padding: 60px 5%;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .training-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .student-card, .review-card, .video-card {
+                width: 260px;
+            }
+            
+            .cta-form {
+                flex-direction: column;
+                width: 100%;
+                max-width: 400px;
+            }
+            
+            .cta-input {
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 80px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .student-card, .review-card, .video-card {
+                width: 240px;
+            }
+            
+            .floating-sidebar {
+                right: 10px;
+                bottom: 10px;
+            }
+            
+            .sidebar-btn {
+                width: 45px;
+                height: 45px;
+            }
+            
+            .sidebar-btn.text-btn {
+                font-size: 12px;
+                padding: 0 15px;
+            }
+        }
+
+    .btn-secondary {
+    background-color: transparent;
+    border: 2px solid #007BFF; 
+    color: #007BFF;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #007BFF; 
+    color: white; 
+}
+    
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <img src="logo.png" alt="Calibre Aviation Academy" class="logo">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#training">Courses</a>
+                <a href="#placements">Placements</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="aboutus.html">About Us</a>
+            </nav>
+            <button class="enquiry-btn" onclick="window.location.href='enquiry.html'">ENQUIRY</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+    <h1>Shape Your Future In Aviation Excellence</h1>
+    <p>Calibre Aviation Academy offers world-class training with industry-leading placement rates and state-of-the-art facilities.</p>
+    <div class="hero-buttons">
+        <button class="btn-primary" onclick="window.location.href='#training'">Explore Courses</button>
+        <button class="btn-secondary" onclick="bookVisit()">Book A Visit</button>
+    </div>
+</section>
+
+<script>
+function bookVisit() {
+    const phoneNumber = "918341040921"; 
+    const message = "I want to book a visit";
+    const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    window.open(whatsappURL, "_blank");
+}
+</script>
+
+
+    <!-- Training Programs -->
+    <section class="section" id="training">
+        <h2 class="section-title">Our Training Programs</h2>
+        <p class="section-subtitle">Comprehensive aviation training programs designed to meet international standards and prepare you for a successful career in the aviation industry.</p>
+        
+        <div class="training-cards">
+            <!-- Ground Handling -->
+            <div class="card">
+                <img src="groundhand.jpg" alt="Ground Handling">
+                <div class="card-content">
+                    <h3>Ground Handling</h3>
+                    <p>Comprehensive training in airport ground operations and aircraft handling services.</p>
+                    <ul>
+                        <li>Baggage Handling</li>
+                        <li>Aircraft Servicing</li>
+                        <li>Safety Procedures</li>
+                    </ul>
+                    <a href="groundhandeling.html" class="btn">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Cabin Crew -->
+            <div class="card">
+                <img src="cabincr.jpg" alt="Cabin Crew">
+                <div class="card-content">
+                    <h3>Cabin Crew</h3>
+                    <p>Professional training for aspiring flight attendants with focus on service and safety.</p>
+                    <ul>
+                        <li>Safety Procedures</li>
+                        <li>Customer Service</li>
+                        <li>Emergency Response</li>
+                    </ul>
+                    <a href="cabincrew.html" class="btn">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Air Ticketing -->
+            <div class="card">
+                <img src="airtick.jpg" alt="Air Ticketing">
+                <div class="card-content">
+                    <h3>Air Ticketing</h3>
+                    <p>Learn professional air ticketing and reservation systems operations management techniques.</p>
+                    <ul>
+                        <li>Reservation Systems</li>
+                        <li>Fare Calculations</li>
+                        <li>Travel Documentation</li>
+                    </ul>
+                    <a href="airticketing.html" class="btn">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Passenger Service Agent -->
+            <div class="card">
+                <img src="passergerser.webp" alt="Passenger Service Agent">
+                <div class="card-content">
+                    <h3>Passenger Service Agent</h3>
+                    <p>Training for airport passenger service and airline ground operations.</p>
+                    <ul>
+                        <li>Check-in Procedures</li>
+                        <li>Passenger Assistance</li>
+                        <li>Flight Documentation</li>
+                    </ul>
+                    <a href="psa.html" class="btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Placements -->
+    <section class="horizontal-scroll-section" id="placements">
+        <h2 class="section-title">Recent Placements</h2>
+        <div class="scroll-container">
+            <div class="scroll-content">
+                <!-- Student Cards -->
+                <div class="student-card">
+                    <img src="student1.png" alt="Tanvi Muvva">
+                    <h4>Tanvi Muvva</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="student 2.png" alt="Ramesh sacral">
+                    <h4>Ramesh sacral</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s10.png" alt="Yuvraj">
+                    <h4>Yuvraj</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s6.png" alt="Neeraj">
+                    <h4>Neeraj</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s5.png" alt="Srivennela">
+                    <h4>Srivennela</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s4.png" alt="Jyothika">
+                    <h4>Jyothika</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s7.png" alt="Nithin">
+                    <h4>Nithin</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s8.png" alt="Fathima">
+                    <h4>Fathima</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s9.png" alt="Siddipet">
+                    <h4>Siddipet</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+                <div class="student-card">
+                    <img src="s3.png" alt="Ram tej">
+                    <h4>Ram tej</h4>
+                    <p>Rajiv Gandhi International Airport</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Graduate Reviews -->
+    <section class="horizontal-scroll-section">
+        <h2 class="section-title">What Our Graduates Say</h2>
+        <p class="section-subtitle">Real Google reviews from our proud alumni sharing their journey at Calibre Aviation Academy.</p>
+        
+        <div class="scroll-container">
+            <div class="scroll-content">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="akul.png" alt="Akula Tejaswini">
+                        <div>
+                            <strong>Akula Tejaswini</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"It was a good experience to know about such an academy.trusted and 100% job placement...classes are being run well..if any one wants means join in calibre Aviation academy..✈️."</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="a.png" alt="Archana Boinipelli">
+                        <div>
+                            <strong>Archana Boinipelli</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"It's my immense pleasure to be a student in this calibre aviation academy.which provides a huge knowledge about aviation industry and the departments it exists and not only about the knowledge of aviation industry also about the communication and soft skills which can give a good path to reach your goals in this industry."</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="s.png" alt="suja cs">
+                        <div>
+                            <strong>suja cs</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"We had privilege to visit the calibre aviation academy today for interaction with organisers. An excellent academy for getting well trained for careers in aviation industry. Classes are being run well , placements are excellent."</p>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="bhav.png" alt="Bhavani Mullapati">
+                        <div>
+                            <strong>Bhavani Mullapati</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"One of the best calibra aviation academy 100% Job in hyderabad."</p>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="jyot.png" alt="Jyothika Reddy">
+                        <div>
+                            <strong>Jyothika Reddy</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"I had an excellent experience with calibre institute of aviation a coaching centre that offers quality course in aviation. They have multiple facilities and approachable faculty who are highly specialized in their fields. I was impressed by the fact that they were no extra fees involved, making it convenient for students."</p>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="boy.png" alt="Boyina Suresh">
+                        <div>
+                            <strong>Boyina Suresh</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Calibre Aviation Academy offers quality training at affordable fees, ensuring every student gets expert guidance and in-depth knowledge for a successful aviation career."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section class="horizontal-scroll-section" id="testimonials">
+        <h2 class="section-title">Video Testimonials</h2>
+        <div class="scroll-container">
+            <div class="scroll-content">
+                <!-- Video 1 -->
+                <div class="video-card" onclick="openModal('video1.mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss1.png" alt="Shaik Azeem">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Shaik Azeem</p>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card" onclick="openModal('video13.mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss2.png" alt="Nandita">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Nandita</p>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card" onclick="openModal('video11 (online-video-cutter.com).mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss3.png" alt="Fathima">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Fathima</p>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card" onclick="openModal('video8.mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss4.png" alt="Akhila">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Akhila</p>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="video-card" onclick="openModal('video9.mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss5.png" alt="Priyanka">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Priyanka</p>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="video-card" onclick="openModal('video3.mp4')">
+                    <div class="thumbnail-container">
+                        <img src="ss6.png" alt="Tanvi Muvva">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="student-name">Tanvi Muvva</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3>Send us a message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone No</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select a subject</option>
+                            <option>Admission Enquiry</option>
+                            <option>Courses</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Enter your message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send message</button>
+                </form>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="location-toggle">
+                    <h3>Location</h3>
+                    <button class="toggle-btn" id="locationToggle">&#9654;</button>
+                </div>
+                
+                <div class="map-placeholder" id="branchMap">Map Placeholder</div>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="branchAddress"></span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span id="branchEmail"></span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span id="branchPhone"></span>
+                    </div>
+                </div>
+                
+                <button class="btn-primary" id="directionBtn" style="width: 100%; margin-bottom: 25px;">Get direction</button>
+                
+                <h3>Connect with us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Bar -->
+    <section class="cta-bar">
+        <div class="cta-content">
+            <div class="cta-text">Ready to start your aviation career?</div>
+            <div class="cta-form">
+                <input type="text" placeholder="First name" class="cta-input">
+                <input type="email" placeholder="Email address" class="cta-input">
+                <button class="cta-btn">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    <div class="footer-content">
+        <div class="footer-about">
+            <img src="logo.png" alt="Calibre Aviation Academy" class="footer-logo">
+            <p class="footer-about">Your One-Stop Solution to Achieve Your Dreams and Accelerate Your Career!</p>
+        </div>
+        
+        <div class="footer-links">
+            <h4>QUICK LINKS</h4>
+            <a href="#home">Home</a>
+            <a href="#training">Courses</a>
+            <a href="#placements">Placements</a>
+            <a href="#testimonials">Testimonials</a>
+        </div>
+        
+        <div class="footer-links">
+            <h4>COURSES</h4>
+            <a href="#">Ground Handling</a>
+            <a href="#">Cabin Crew</a>
+            <a href="#">Air Cargo</a>
+            <a href="#">Air Ticketing</a>
+        </div>
+        
+        <div class="footer-links">
+            <h4>HELP</h4>
+            <a href="tel:08341040921">08341040921</a>
+            <a href="CAA_Refund_Policy.pdf" target="_blank">Calibre Refund Policy</a>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© Copyright 2023, All Rights Reserved by Calibre Aviation Academy</p>
+    </div>
+</footer>
+
+
+    <!-- Floating Sidebar -->
+    <div class="floating-sidebar">
+        <a href="tel:08341040921" class="sidebar-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="#" class="sidebar-btn">
+            <i class="fas fa-map-marker-alt"></i>
+        </a>
+        <a href="enquiry.html" class="sidebar-btn text-btn">ENQUIRY</a>
+        <a href="feedback.html" class="sidebar-btn text-btn">FEEDBACK</a>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+            <iframe id="modalVideo" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Branch Data
+        const branches = [
+            {
+                address: `2nd floor, Veda Library building, 105/2 Rt, Road No #1,
+                          Close to Metro Pillar No. 1033, beside Sindhu Logistics,
+                          Sanjeeva Reddy Nagar, Hyderabad, Telangana 500038`,
+                email: "calibreaviation@gmail.com",
+                phone: "08341040921",
+                mapContent: "Map Placeholder for Veda Library branch",
+                directionUrl: "https://maps.google.com/?q=Veda+Library+building"
+            },
+            {
+                address: `Sri Sai Nilayam, 40-17/4/1, opp. to Canara Towers,
+                          Chandra Mouli Puram, Sriram Nagar, Benz Circle,
+                          Vijayawada, Andhra Pradesh 520010`,
+                email: "calibreaviation@gmail.com",
+                phone: "08341040921",
+                mapContent: "Map Placeholder for Vijayawada branch",
+                directionUrl: "https://www.google.com/maps/dir//Sri+Sai+Nilayam,+40-17%2F4%2F1,+opp.+to+Canara+Towers,+Chandra+Mouli+Puram,+Sriram+Nagar,+Benz+Circle,+Vijayawada,+Andhra+Pradesh+520010"
+            }
+        ];
+        
+        let currentBranch = 0;
+        
+        // DOM elements
+        const addressEl = document.getElementById('branchAddress');
+        const emailEl = document.getElementById('branchEmail');
+        const phoneEl = document.getElementById('branchPhone');
+        const mapEl = document.getElementById('branchMap');
+        const directionBtn = document.getElementById('directionBtn');
+        const locationToggle = document.getElementById('locationToggle');
+        
+        function updateBranchInfo(index) {
+            const branch = branches[index];
+            
+            // Fade out
+            addressEl.style.opacity = 0;
+            mapEl.style.opacity = 0;
+            emailEl.style.opacity = 0;
+            phoneEl.style.opacity = 0;
+            directionBtn.style.opacity = 0;
+            
+            setTimeout(() => {
+                addressEl.textContent = branch.address;
+                mapEl.textContent = branch.mapContent;
+                emailEl.textContent = branch.email;
+                phoneEl.textContent = branch.phone;
+                directionBtn.onclick = () => window.open(branch.directionUrl, '_blank');
+                
+                // Fade in
+                addressEl.style.opacity = 1;
+                mapEl.style.opacity = 1;
+                emailEl.style.opacity = 1;
+                phoneEl.style.opacity = 1;
+                directionBtn.style.opacity = 1;
+            }, 300);
+            
+            locationToggle.classList.toggle('rotate', index !== 0);
+        }
+        
+        // Toggle branches on arrow click
+        locationToggle.addEventListener('click', () => {
+            currentBranch = (currentBranch + 1) % branches.length;
+            updateBranchInfo(currentBranch);
+        });
+        
+        updateBranchInfo(currentBranch);
+        
+        // WhatsApp form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            // Format message for WhatsApp
+            const whatsappMessage = 
+                `*Contact Enquiry*%0A%0A` +
+                `*Name:* ${name}%0A` +
+                `*Email:* ${email}%0A` +
+                `*Phone:* ${phone}%0A` +
+                `*Subject:* ${subject}%0A` +
+                `*Message:* ${message}`;
+            
+            // Your WhatsApp number (country code + number, no + or spaces)
+            const phoneNumber = "918341040921";
+            
+            // Open WhatsApp
+            const waURL = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
+            window.open(waURL, '_blank');
+        });
+        
+        // Video Modal Functions
+        function openModal(videoSrc) {
+            const modal = document.getElementById("videoModal");
+            const iframe = document.getElementById("modalVideo");
+            
+            if (videoSrc.endsWith(".mp4")) {
+                iframe.outerHTML = `<video id="modalVideo" controls autoplay style="width:100%; height:100%; border-radius:8px;"><source src="${videoSrc}" type="video/mp4"></video>`;
+            } else {
+                iframe.outerHTML = `<iframe id="modalVideo" src="${videoSrc}?autoplay=1" frameborder="0" allowfullscreen></iframe>`;
+            }
+            
+            modal.style.display = "block";
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById("videoModal");
+            modal.style.display = "none";
+            const iframe = document.getElementById("modalVideo");
+            iframe.src = "";
+        }
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('videoModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
